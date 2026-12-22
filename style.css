@@ -314,3 +314,38 @@ footer {
 .contact-details strong {
     color: #ffffff;
 }
+
+/* ==============================
+   CERTIFICATION BADGES
+============================== */
+
+.certification-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.certification-card {
+    text-align: center;
+    max-width: 100%;
+}
+
+.certification-card img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin: 10px auto 20px;
+    display: block;
+}
+
+.certification-card a {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .certification-grid {
+        grid-template-columns: 1fr;
+    }
+}
